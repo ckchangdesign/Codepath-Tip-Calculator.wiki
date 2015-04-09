@@ -1,1 +1,1 @@
-![tips_ck](https://dl-web.dropbox.com/get/Codepath/tip_ck.gif?_subject_uid=54295995&w=AACM3LuMyCqi7pMjhj-MWRMOLkZPEr_IivQtYduziFsR0A)
+![tip gif](https://www.dropbox.com/s/odc1bavkpd2ld1g/tip_ck.gif?dl=0)
